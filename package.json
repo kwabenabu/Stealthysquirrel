@@ -1,0 +1,22 @@
+{
+    "name": "node-app",
+    "version": "1.0.0",
+    "description": "A simple Node.js application",
+    "main": "index.js",
+    "dependencies": {
+        "@supabase/supabase-js": "^2.45.0",
+        "dotenv": "^17.2.3",
+        "node-fetch": "^3.3.2",
+        "openai": "^4.56.0"
+    },
+    "scripts": {
+        "start": "node index.js",
+        "pipeline:run": "node src/reddit/run.mjs",
+        "test:env": "node scripts/test-env.mjs",
+        "test:api:hello": "node scripts/test-api-hello.mjs",
+        "test:edge": "node scripts/test-edge-embed-text.mjs",
+        "test:views": "node scripts/test-views.mjs",
+        "test:e2e": "node scripts/test-e2e.mjs",
+        "test:all": "npm run test:env && npm run test:api:hello && npm run test:edge && npm run test:e2e && npm run test:views"
+    }
+}
